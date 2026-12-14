@@ -105,4 +105,5 @@ Suggestions, bug reports, and feedback are welcome. If you find an issue or have
 
 ---
 **MyCalc** — Simple calculations. Your style. 
+
 Developed by ***Samuel Manas***
