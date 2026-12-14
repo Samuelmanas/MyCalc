@@ -1,0 +1,25 @@
+
+# macOS
+.DS_Store
+
+# Android
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+
+# iOS
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.ipa
+*.dSYM.zip
+
+# Secrets
+.env
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
