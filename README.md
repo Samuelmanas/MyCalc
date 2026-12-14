@@ -103,8 +103,6 @@ This allows each version to use the tools, interface conventions, and capabiliti
 
 Suggestions, bug reports, and feedback are welcome. If you find an issue or have an idea for improvement, feel free to open an issue.
 
-
-**MyCalc** — Simple calculations. Your style. 
-
 ---
+**MyCalc** — Simple calculations. Your style. 
 Developed by ***Samuel Manas***
